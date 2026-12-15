@@ -17,7 +17,7 @@
 - Run app: `./gradlew bootRun` (uses `application.properties`).
 - Tests: `./gradlew test` (JUnit 5, Spring Boot Test).
 - Build jar: `./gradlew build`; run: `java -jar build/libs/Aiary-Cproject-*.jar`.
-- Override DB via env: `SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5444/aiary SPRING_DATASOURCE_USERNAME=aiary SPRING_DATASOURCE_PASSWORD=... ./gradlew bootRun`.
+- Override DB via env: `SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5444/aiary SPRING_DATASOURCE_USERNAME=aiary SPRING_DATASOURCE_PASSWORD=your_password ./gradlew bootRun`.
 
 ## Coding Style & Naming Conventions
 - Indentation: 4 spaces; braces on same line; one class per file.

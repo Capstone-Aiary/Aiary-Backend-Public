@@ -26,7 +26,7 @@ docker-compose up -d db
 ```bash
 SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5444/aiary \
 SPRING_DATASOURCE_USERNAME=aiary \
-SPRING_DATASOURCE_PASSWORD=tjsgprjstkd \
+SPRING_DATASOURCE_PASSWORD=your_password \
 ./gradlew bootRun
 ```
 

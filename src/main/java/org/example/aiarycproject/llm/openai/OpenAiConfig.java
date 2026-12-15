@@ -16,11 +16,9 @@ public class OpenAiConfig {
     @Bean
     public OpenAIClient openAIClient() {
         String apiKey = properties.getApiKey();
-        System.out.println("DEBUG: OpenAI API Key from properties: " + (apiKey != null ? apiKey.substring(0, Math.min(20, apiKey.length())) + "..." : "null"));
 
         if (apiKey == null || apiKey.isEmpty()) {
             apiKey = System.getenv("OPENAI_API_KEY");
-            System.out.println("DEBUG: OpenAI API Key from env: " + (apiKey != null ? apiKey.substring(0, Math.min(20, apiKey.length())) + "..." : "null"));
         }
 
         if (apiKey == null || apiKey.isEmpty()) {
